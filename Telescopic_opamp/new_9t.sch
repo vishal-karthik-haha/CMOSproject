@@ -79,7 +79,7 @@ N 1190 -270 1190 -230 {lab=#net9}
 N 1220 -810 1250 -810 {lab=#net1}
 N 1490 -820 1520 -820 {lab=#net6}
 C {opin.sym} 1760 -610 0 0 {name=p1 lab=vout}
-C {/home/jaswanth/eda_tools/open_pdks/sky130/sky130A/libs.tech/xschem/sky130_fd_pr/pfet_01v8.sym} 1470 -920 0 0 {name=M3
+C {/home/vishal/eda_tools/open_pdks/sky130/sky130A/libs.tech/xschem/sky130_fd_pr/pfet_01v8.sym} 1470 -920 0 0 {name=M3
 W=10
 L=1
 nf=1
@@ -93,7 +93,7 @@ sa=0 sb=0 sd=0
 model=pfet_01v8
 spiceprefix=X
 }
-C {/home/jaswanth/eda_tools/open_pdks/sky130/sky130A/libs.tech/xschem/sky130_fd_pr/pfet_01v8.sym} 1270 -920 0 1 {name=M4
+C {/home/vishal/eda_tools/open_pdks/sky130/sky130A/libs.tech/xschem/sky130_fd_pr/pfet_01v8.sym} 1270 -920 0 1 {name=M4
 W=10
 L=1
 nf=1
@@ -107,7 +107,7 @@ sa=0 sb=0 sd=0
 model=pfet_01v8
 spiceprefix=X
 }
-C {/home/jaswanth/eda_tools/open_pdks/sky130/sky130A/libs.tech/xschem/sky130_fd_pr/nfet_01v8.sym} 1230 -360 0 0 {name=M5
+C {/home/vishal/eda_tools/open_pdks/sky130/sky130A/libs.tech/xschem/sky130_fd_pr/nfet_01v8.sym} 1230 -360 0 0 {name=M5
 W=10
 L=1
 nf=1 
@@ -121,7 +121,7 @@ sa=0 sb=0 sd=0
 model=nfet_01v8
 spiceprefix=X
 }
-C {/home/jaswanth/eda_tools/open_pdks/sky130/sky130A/libs.tech/xschem/sky130_fd_pr/nfet_01v8.sym} 1510 -360 0 1 {name=M6
+C {/home/vishal/eda_tools/open_pdks/sky130/sky130A/libs.tech/xschem/sky130_fd_pr/nfet_01v8.sym} 1510 -360 0 1 {name=M6
 W=10
 L=1
 nf=1 
@@ -135,7 +135,7 @@ sa=0 sb=0 sd=0
 model=nfet_01v8
 spiceprefix=X
 }
-C {/home/jaswanth/eda_tools/open_pdks/sky130/sky130A/libs.tech/xschem/sky130_fd_pr/nfet_01v8.sym} 1350 -230 0 0 {name=M7
+C {/home/vishal/eda_tools/open_pdks/sky130/sky130A/libs.tech/xschem/sky130_fd_pr/nfet_01v8.sym} 1350 -230 0 0 {name=M7
 W=6
 L=1
 nf=1 
@@ -151,7 +151,7 @@ spiceprefix=X
 }
 C {ipin.sym} 1120 -360 0 0 {name=p2 lab=vip}
 C {ipin.sym} 1620 -360 0 1 {name=p3 lab=vin}
-C {/home/jaswanth/eda_tools/open_pdks/sky130/sky130A/libs.tech/xschem/sky130_fd_pr/pfet_01v8.sym} 1270 -770 0 1 {name=M1
+C {/home/vishal/eda_tools/open_pdks/sky130/sky130A/libs.tech/xschem/sky130_fd_pr/pfet_01v8.sym} 1270 -770 0 1 {name=M1
 W=16
 L=1
 nf=1
@@ -165,7 +165,7 @@ sa=0 sb=0 sd=0
 model=pfet_01v8
 spiceprefix=X
 }
-C {/home/jaswanth/eda_tools/open_pdks/sky130/sky130A/libs.tech/xschem/sky130_fd_pr/pfet_01v8.sym} 1470 -770 0 0 {name=M2
+C {/home/vishal/eda_tools/open_pdks/sky130/sky130A/libs.tech/xschem/sky130_fd_pr/pfet_01v8.sym} 1470 -770 0 0 {name=M2
 W=16
 L=1
 nf=1
@@ -179,7 +179,7 @@ sa=0 sb=0 sd=0
 model=pfet_01v8
 spiceprefix=X
 }
-C {/home/jaswanth/eda_tools/open_pdks/sky130/sky130A/libs.tech/xschem/sky130_fd_pr/nfet_01v8.sym} 1270 -490 0 1 {name=M8
+C {/home/vishal/eda_tools/open_pdks/sky130/sky130A/libs.tech/xschem/sky130_fd_pr/nfet_01v8.sym} 1270 -490 0 1 {name=M8
 W=6
 L=1
 nf=1 
@@ -193,7 +193,7 @@ sa=0 sb=0 sd=0
 model=nfet_01v8
 spiceprefix=X
 }
-C {/home/jaswanth/eda_tools/open_pdks/sky130/sky130A/libs.tech/xschem/sky130_fd_pr/nfet_01v8.sym} 1470 -490 0 0 {name=M9
+C {/home/vishal/eda_tools/open_pdks/sky130/sky130A/libs.tech/xschem/sky130_fd_pr/nfet_01v8.sym} 1470 -490 0 0 {name=M9
 W=6
 L=1
 nf=1 
@@ -220,7 +220,7 @@ C {vsource.sym} 1600 -330 0 0 {name=V5 value="dc 1 ac -1" savecurrent=false}
 C {gnd.sym} 1600 -300 0 0 {name=l2 lab=GND}
 C {gnd.sym} 1290 -180 0 0 {name=l3 lab=GND}
 C {gnd.sym} 1630 -550 0 0 {name=l4 lab=GND}
-C {/home/jaswanth/eda_tools/open_pdks/sky130/sky130A/libs.tech/xschem/sky130_fd_pr/nfet_01v8.sym} 1160 -230 0 1 {name=M10
+C {/home/vishal/eda_tools/open_pdks/sky130/sky130A/libs.tech/xschem/sky130_fd_pr/nfet_01v8.sym} 1160 -230 0 1 {name=M10
 W=6
 L=1
 nf=1 
@@ -246,4 +246,4 @@ C {code_shown.sym} 590 -810 0 0 {name=s1 only_toplevel=false value = "
   setplot ac1
   plot db(vout/vip)
 .endc"}
-C {code_shown.sym} 290 -610 0 0 {name=MODEL only_toplevel=false value=".lib /home/jaswanth/eda_tools/open_pdks/sources/sky130_fd_pr/models/sky130.lib.spice tt"}
+C {code_shown.sym} 290 -610 0 0 {name=MODEL only_toplevel=false value=".lib /home/vishal/eda_tools/open_pdks/sources/sky130_fd_pr/models/sky130.lib.spice tt"}
